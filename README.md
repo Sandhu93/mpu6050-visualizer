@@ -6,6 +6,8 @@ Real-time 3D orientation visualisation of an **MPU6050** 6-axis IMU connected to
 ![Arduino](https://img.shields.io/badge/Arduino-ESP32-green)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
+![MPU6050 Visualiser Output](image.png)
+
 ---
 
 ## Table of Contents
